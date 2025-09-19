@@ -1,0 +1,10 @@
+# For the web app (app.py)
+streamlit
+numpy
+scikit-learn
+joblib
+
+# Optional: for development
+pytest
+black
+flake8
